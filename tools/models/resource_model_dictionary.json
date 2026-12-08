@@ -1,0 +1,43 @@
+{
+  "plain_model_version": "packed2b-final-postroute",
+  "LUT": {
+    "fixed": 3081.9999999998836,
+    "engine": 4945.399999999994,
+    "per_set": 2625.4000000000815,
+    "hash": {
+      "short": {
+        "reference_log": 14,
+        "log_slope": 377.5,
+        "disabled": -711.5
+      },
+      "long": {
+        "reference_log": 14,
+        "log_slope": 374.5,
+        "disabled": -718.5
+      }
+    }
+  },
+  "FF": {
+    "fixed": 6202.499999999796,
+    "engine": 6211.999999999985,
+    "per_set": 4462.50000000016,
+    "hash": {
+      "short": {
+        "reference_log": 14,
+        "log_slope": 433.5,
+        "disabled": -1323.0
+      },
+      "long": {
+        "reference_log": 14,
+        "log_slope": 432.0,
+        "disabled": -1292.0
+      }
+    }
+  },
+  "BRAM36": {
+    "fixed": 7.5,
+    "per_set": 7.5,
+    "multi_context_per_set": 0.5
+  },
+  "DSP_delta": 0
+}

@@ -1,0 +1,110 @@
+{
+  "platforms": {
+    "u55c": {
+      "name": "Alveo U55C",
+      "scenario": "Cloudflare / network / SmartNIC",
+      "platform_arg": "xilinx_u55c_gen3x16_xdma_3_202210_1",
+      "lut": 1303680,
+      "ff": 2607360,
+      "bram36": 2016,
+      "uram288": 960,
+      "dsp": 9024,
+      "dram_bw_gbps": 460.0
+    },
+    "smartssd": {
+      "name": "SmartSSD Gen2 / Versal Prime VM1802",
+      "scenario": "RocksDB / computational storage",
+      "platform_arg": "xilinx_u55c_gen3x16_xdma_3_202210_1",
+      "lut": 900000,
+      "ff": 1800000,
+      "bram36": 967.1111111111111,
+      "uram288": 462.22222222222223,
+      "dsp": 1968,
+      "dram_bw_gbps": 102.0
+    },
+    "ku15p": {
+      "name": "Kintex UltraScale+ KU15P",
+      "scenario": "ZFS",
+      "platform_arg": "xilinx_u55c_gen3x16_xdma_3_202210_1",
+      "lut": 522720,
+      "ff": 1045440,
+      "bram36": 984,
+      "uram288": 128,
+      "dsp": 1968,
+      "dram_bw_gbps": null
+    },
+    "versal-edge": {
+      "name": "Versal AI Edge",
+      "scenario": "zram / embedded",
+      "platform_arg": "xilinx_u55c_gen3x16_xdma_3_202210_1",
+      "lut": 521000,
+      "ff": 1042000,
+      "bram36": 600.1777777777778,
+      "uram288": 264.17777777777775,
+      "dsp": 1312,
+      "dram_bw_gbps": 76.8
+    }
+  },
+  "applications": {
+    "cloudflare": {
+      "name": "Cloudflare (dictionary)",
+      "scenario": "1 KiB network payloads",
+      "mode": "dictionary",
+      "config_overrides": {
+        "WINDOW_LOG": 17,
+        "BLOCK_LOG": 10,
+        "CHAIN_LOG": 15,
+        "HASH_TABLE_LOG": 0,
+        "SRC_SHORT_HASH_LOG": 15,
+        "SRC_LONG_HASH_LOG": 0,
+        "DICT_CAPACITY_LOG": 16,
+        "MAX_FILE_LOG": 17
+      }
+    },
+    "rocksdb": {
+      "name": "RocksDB compaction",
+      "scenario": "Computational storage",
+      "mode": "plain",
+      "config_overrides": {
+        "WINDOW_LOG": 13,
+        "BLOCK_LOG": 13,
+        "CHAIN_LOG": 14,
+        "HASH_TABLE_LOG": 14,
+        "SRC_SHORT_HASH_LOG": 14,
+        "SRC_LONG_HASH_LOG": 14,
+        "DICT_CAPACITY_LOG": 12,
+        "MAX_FILE_LOG": 13
+      }
+    },
+    "zfs": {
+      "name": "ZFS",
+      "scenario": "8 KiB filesystem blocks",
+      "mode": "plain",
+      "config_overrides": {
+        "WINDOW_LOG": 13,
+        "BLOCK_LOG": 13,
+        "CHAIN_LOG": 13,
+        "HASH_TABLE_LOG": 13,
+        "SRC_SHORT_HASH_LOG": 13,
+        "SRC_LONG_HASH_LOG": 13,
+        "DICT_CAPACITY_LOG": 13,
+        "MAX_FILE_LOG": 13
+      }
+    },
+    "zram": {
+      "name": "zram / embedded",
+      "scenario": "4 KiB memory pages; dictionary can be enabled manually",
+      "mode": "plain",
+      "config_overrides": {
+        "WINDOW_LOG": 12,
+        "BLOCK_LOG": 12,
+        "CHAIN_LOG": 14,
+        "HASH_TABLE_LOG": 14,
+        "SRC_SHORT_HASH_LOG": 14,
+        "SRC_LONG_HASH_LOG": 14,
+        "DICT_CAPACITY_LOG": 12,
+        "MAX_FILE_LOG": 12
+      }
+    }
+  }
+}

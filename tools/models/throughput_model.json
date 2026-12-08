@@ -1,0 +1,24 @@
+{
+  "version": "silesia-packed2b-time-max3",
+  "reference_config": {
+    "WINDOW_LOG": 20,
+    "BLOCK_LOG": 17,
+    "SRC_SHORT_HASH_LOG": 14,
+    "SRC_LONG_HASH_LOG": 15,
+    "LIT_HEADER_BURST_BEATS": 32,
+    "LIT_ENC_BURST_BEATS": 32,
+    "RAW_LITERAL_BURST_BEATS": 64,
+    "SEQ_HEADER_BURST_BEATS": 8,
+    "SEQ_PAYLOAD_BURST_BEATS": 16
+  },
+  "time_model": {
+    "parameters": {
+      "a": 0.769321117707012,
+      "h": 362.780296170779,
+      "g": 0.12694965908100833
+    },
+    "minimum_block_bytes": 1024,
+    "maximum_block_bytes": 131072,
+    "maximum_validated_file_bytes": 1048576
+  }
+}

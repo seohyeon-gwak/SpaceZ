@@ -1,0 +1,173 @@
+{
+  "fixed_bursts": {
+    "LIT_HEADER_BURST_BEATS": 32,
+    "LIT_ENC_BURST_BEATS": 32,
+    "RAW_LITERAL_BURST_BEATS": 64,
+    "SEQ_HEADER_BURST_BEATS": 8,
+    "SEQ_PAYLOAD_BURST_BEATS": 16
+  },
+  "log_ranges": {
+    "WINDOW_LOG": [
+      10,
+      20
+    ],
+    "BLOCK_LOG": [
+      10,
+      17
+    ],
+    "MAX_FILE_LOG": [
+      10,
+      21
+    ],
+    "SRC_SHORT_HASH_LOG": [
+      12,
+      15
+    ],
+    "SRC_LONG_HASH_LOG": [
+      13,
+      16
+    ]
+  },
+  "burst_ranges": {
+    "LIT_HEADER_BURST_BEATS": [
+      32,
+      128
+    ],
+    "LIT_ENC_BURST_BEATS": [
+      32,
+      128
+    ],
+    "RAW_LITERAL_BURST_BEATS": [
+      64,
+      128
+    ],
+    "SEQ_HEADER_BURST_BEATS": [
+      8,
+      32
+    ],
+    "SEQ_PAYLOAD_BURST_BEATS": [
+      16,
+      64
+    ]
+  },
+  "LUT": {
+    "topology": [
+      12679.899999999985,
+      14004.600000000004,
+      42768.70000000005,
+      8476.899999999861
+    ],
+    "max_file_slope": 124.9090909090909,
+    "window": [
+      [
+        10,
+        0
+      ],
+      [
+        17,
+        1134
+      ],
+      [
+        19,
+        1501
+      ],
+      [
+        20,
+        1946
+      ]
+    ],
+    "block": [
+      [
+        10,
+        0
+      ],
+      [
+        12,
+        443
+      ],
+      [
+        13,
+        1337
+      ],
+      [
+        14,
+        1769
+      ],
+      [
+        17,
+        2636
+      ]
+    ],
+    "short_slope": 105.66666666666667,
+    "long_slope": 146.33333333333334,
+    "short_disabled": -1900,
+    "long_disabled": -2213,
+    "burst": {
+      "LIT_HEADER_BURST_BEATS": -528,
+      "LIT_ENC_BURST_BEATS": 4658,
+      "RAW_LITERAL_BURST_BEATS": 1390,
+      "SEQ_HEADER_BURST_BEATS": 210,
+      "SEQ_PAYLOAD_BURST_BEATS": 953
+    }
+  },
+  "FF": {
+    "topology": [
+      19375.749999999978,
+      20439.000000000015,
+      47582.250000000065,
+      6444.249999999777
+    ],
+    "max_file_slope": 231.1818181818182,
+    "window": [
+      [
+        10,
+        0
+      ],
+      [
+        17,
+        563
+      ],
+      [
+        19,
+        822
+      ],
+      [
+        20,
+        1034
+      ]
+    ],
+    "block": [
+      [
+        10,
+        0
+      ],
+      [
+        12,
+        726
+      ],
+      [
+        13,
+        1400
+      ],
+      [
+        14,
+        1824
+      ],
+      [
+        17,
+        2900
+      ]
+    ],
+    "short_slope": 70.33333333333333,
+    "long_slope": 84.66666666666667,
+    "short_disabled": -3336,
+    "long_disabled": -3492,
+    "burst": {
+      "LIT_HEADER_BURST_BEATS": -608,
+      "LIT_ENC_BURST_BEATS": -710,
+      "RAW_LITERAL_BURST_BEATS": -260,
+      "SEQ_HEADER_BURST_BEATS": -737,
+      "SEQ_PAYLOAD_BURST_BEATS": -816
+    }
+  }
+}
